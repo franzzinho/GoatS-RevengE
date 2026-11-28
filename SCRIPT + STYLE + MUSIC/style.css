@@ -5753,3 +5753,387 @@ body.gcp-page::before, body.gcp-page::after
         margin-bottom: 12px;
     }
 }
+
+/* ------------------ STYLE SEZIONE: VIDEO IDEAS ------------------ */
+
+/* NAVBAR */
+.gvi-page .navbar.gcp-nav
+{
+    position: relative !important;
+    inset: auto !important;
+}
+
+.gvi-page .gcp-nav-links
+{
+    flex-wrap: wrap;
+}
+
+.gvi-page .gvi-main
+{
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    background: var(--gcp-paper);
+    color: var(--gcp-ink);
+    text-align: left;
+}
+
+/* HERO */
+.gvi-page .gvi-hero
+{
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: clamp(52px, 7vw, 110px) 0;
+    background: var(--gcp-ink);
+    color: var(--gcp-paper);
+    border-bottom: 8px solid var(--gcp-blue);
+}
+
+.gvi-page .gvi-hero-grid
+{
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr);
+    align-items: end;
+    gap: clamp(32px, 6vw, 88px);
+}
+
+.gvi-page .gvi-hero-copy
+{
+    min-width: 0;
+}
+
+.gvi-page .gvi-hero h1
+{
+    font-size: clamp(4.5rem, 11vw, 11rem);
+    line-height: .85;
+    letter-spacing: -.055em;
+}
+
+.gvi-page .gvi-hero h1 > span
+{
+    display: block;
+    color: #B7C5FF;
+    margin-top: 12px;
+}
+
+.gvi-page .gvi-hero .gvi-hero-question
+{
+    margin: 30px 0 8px;
+    font-size: clamp(1.5rem, 3vw, 2.45rem);
+    font-weight: 850;
+    line-height: 1.15;
+    letter-spacing: -.035em;
+}
+
+.gvi-page .gvi-hero .gvi-hero-text
+{
+    max-width: 650px;
+    color: #D0D2CB;
+    font-size: clamp(1rem, 1.6vw, 1.25rem);
+    line-height: 1.6;
+}
+
+.gvi-page .gvi-tags
+{
+    margin: 26px 0 32px;
+}
+
+/* COMMUNITY INDEX */
+.gvi-page .gvi-hero-index
+{
+    min-width: 0;
+    padding: clamp(18px, 3vw, 34px);
+    background: var(--gcp-blue);
+    color: #FFFFFF;
+}
+
+.gvi-page .gvi-hero-index > .gcp-mono
+{
+    display: block;
+    color: #FFFFFF;
+}
+
+.gvi-page .gvi-index-mark
+{
+    padding: 36px 0;
+    font-family: Impact, "Arial Black", sans-serif;
+    font-size: clamp(2.6rem, 7vw, 7.6rem);
+    font-weight: 900;
+    letter-spacing: -.075em;
+    line-height: 1;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.gvi-page .gvi-index-mark > span
+{
+    color: #B7C5FF;
+}
+
+.gvi-page .gvi-index-row
+{
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 0;
+    border-top: 1px solid #A8B9FF;
+    font-size: .82rem;
+    font-weight: 800;
+    letter-spacing: .03em;
+}
+
+.gvi-page .gvi-index-row:hover
+{
+    color: #E1E7FF;
+}
+
+.gvi-page .gvi-index-row:focus-visible
+{
+    outline-color: #FFFFFF;
+}
+
+.gvi-page .gvi-index-row > span:last-child
+{
+    font-size: 1.35rem;
+}
+
+/* IDEE PROPOSTE E RICEVUTE */
+.gvi-page .gvi-section
+{
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding-block: clamp(48px, 7vw, 100px);
+    scroll-margin-top: 20px;
+}
+
+.gvi-page .gvi-community
+{
+    background: #E5E3DB;
+    border-block: 1px solid var(--gcp-line);
+}
+
+.gvi-page .gvi-section-header
+{
+    display: grid;
+    grid-template-columns: minmax(0, .25fr) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(18px, 4vw, 60px);
+    margin-bottom: 35px;
+    border-top: 2px solid var(--gcp-ink);
+    padding-top: 28px;
+}
+
+.gvi-page .gvi-section-number
+{
+    color: var(--gcp-blue);
+    font-family: Impact, "Arial Black", sans-serif;
+    font-size: clamp(3.2rem, 9vw, 8rem);
+    font-weight: 900;
+    line-height: .9;
+    letter-spacing: -.06em;
+}
+
+.gvi-page .gvi-section-number > span
+{
+    color: var(--gcp-ink);
+}
+
+.gvi-page .gvi-section-heading
+{
+    margin: 0;
+    min-width: 0;
+}
+
+.gvi-page .gvi-section-heading h2
+{
+    margin-top: 10px;
+    font-size: clamp(2.4rem, 5vw, 5.4rem);
+    line-height: .98;
+    overflow-wrap: anywhere;
+}
+
+.gvi-page .gvi-section-heading p
+{
+    max-width: 720px;
+    margin-top: 18px;
+    color: #50534E;
+    line-height: 1.6;
+}
+
+/* GOOGLE FORM + GOOGLE SHEETS */
+.gvi-page .gvi-frame-wrapper
+{
+    width: 100%;
+    min-width: 0;
+    border: 1px solid var(--gcp-ink);
+    background: var(--gcp-white);
+    box-shadow: 7px 7px 0 var(--gcp-ink);
+}
+
+.gvi-page .gvi-frame-topbar
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    min-height: 64px;
+    padding: 14px 22px;
+    background: var(--gcp-ink);
+    color: var(--gcp-paper);
+}
+
+.gvi-page .gvi-frame-label
+{
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+}
+
+.gvi-page .gvi-frame-label i
+{
+    color: #B7C5FF;
+}
+
+.gvi-page .gvi-frame-topbar .gvi-external-link
+{
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    min-height: 42px;
+    padding: 9px 14px;
+    border: 1px solid #A8B9FF;
+    color: #FFFFFF;
+    font-size: .79rem;
+    font-weight: 800;
+    line-height: 1.4;
+    transition: background .2s ease, color .2s ease;
+}
+
+.gvi-page .gvi-frame-topbar .gvi-external-link:hover
+{
+    background: var(--gcp-paper);
+    color: var(--gcp-ink);
+}
+
+.gvi-page .gvi-frame-topbar .gvi-external-link:focus-visible
+{
+    outline-color: #B7C5FF;
+}
+
+.gvi-page .gvi-frame
+{
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: #FFFFFF;
+}
+
+.gvi-page .gvi-form-frame
+{
+    height: 900px;
+}
+
+.gvi-page .gvi-community-frame
+{
+    height: 620px;
+}
+
+/* TABLET */
+@media (max-width: 950px)
+{
+    .gvi-page .gvi-hero-grid
+    {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .gvi-page .gvi-hero h1
+    {
+        font-size: clamp(4.8rem, 14vw, 9rem);
+    }
+
+    .gvi-page .gvi-hero-index
+    {
+        max-width: 540px;
+    }
+
+    .gvi-page .gvi-section-header
+    {
+        grid-template-columns: minmax(0, .2fr) minmax(0, 1fr);
+    }
+}
+
+/* SMARTPHONE */
+@media (max-width: 600px)
+{
+    .gvi-page .gvi-hero h1
+    {
+        font-size: clamp(3.4rem, 15vw, 5.6rem);
+    }
+
+    .gvi-page .gvi-hero .gvi-hero-question
+    {
+        margin-top: 24px;
+    }
+
+    .gvi-page .gvi-index-mark
+    {
+        padding-block: 24px;
+        font-size: 4.2rem;
+    }
+
+    .gvi-page .gvi-section-header
+    {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+        margin-bottom: 26px;
+    }
+
+    .gvi-page .gvi-section-number
+    {
+        font-size: 3.2rem;
+    }
+
+    .gvi-page .gvi-section-heading h2
+    {
+        font-size: clamp(2.15rem, 9vw, 3.2rem);
+    }
+
+    .gvi-page .gvi-frame-wrapper
+    {
+        box-shadow: 4px 4px 0 var(--gcp-ink);
+    }
+
+    .gvi-page .gvi-frame-topbar
+    {
+        padding: 15px;
+    }
+
+    .gvi-page .gvi-frame-topbar .gvi-external-link
+    {
+        width: 100%;
+    }
+
+    .gvi-page .gvi-form-frame
+    {
+        height: 1050px;
+    }
+
+    .gvi-page .gvi-community-frame
+    {
+        height: 540px;
+    }
+}
