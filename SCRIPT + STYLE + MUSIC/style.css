@@ -6744,3 +6744,89 @@ body.gcp-page::before, body.gcp-page::after
         gap: 7px;
     }
 }
+
+/* ------------------ STYLE SEZIONE: PRIVACY ------------------ */
+
+/* CATEGORIE DEI DATI E BASI GIURIDICHE */
+.gpv-page .gpv-fields
+{
+    margin-bottom: 16px;
+}
+
+.gpv-page .gpv-fields > div
+{
+    grid-template-columns: minmax(0, 190px) minmax(0, 1fr);
+    align-items: baseline;
+}
+
+.gpv-page .gpv-fields dt
+{
+    color: var(--gcp-ink);
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.gpv-page .gpv-fields dd
+{
+    color: var(--gcp-ink);
+    line-height: 1.65;
+}
+
+.gpv-page .gpv-fields-pending dd
+{
+    color: #793C2D;
+}
+
+/* LINK NEL TESTO */
+.gpv-page .gld-clause p a
+{
+    color: var(--gcp-blue);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* MOBILE */
+@media (max-width: 600px)
+{
+    .gpv-page .gpv-fields > div
+    {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 5px;
+    }
+}
+
+/* ------------------ STYLE SEZIONE: TERMINI ------------------ */
+
+/* LINK AI DOCUMENTI */
+.gtr-page .gtr-inline-links
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 24px;
+    margin-top: 16px;
+}
+
+.gtr-page .gtr-inline-links a
+{
+    color: var(--gcp-blue);
+    font-weight: 700;
+    font-size: .92rem;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.gtr-page .gtr-inline-links a:hover
+{
+    color: var(--gcp-ink);
+}
+
+/* DOCUMENTI CORRELATI */
+.gtr-page .gtr-related-intro
+{
+    max-width: 760px;
+    margin: 0 0 16px;
+    color: #383A34;
+    font-size: .95rem;
+    line-height: 1.65;
+}
