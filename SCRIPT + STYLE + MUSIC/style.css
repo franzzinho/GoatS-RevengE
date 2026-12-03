@@ -2281,6 +2281,49 @@ body.goats-editorial-home
     }
 }
 
+/* IMAGE - FUORI DALLE RIGHE */
+.gh-editorial-title-row 
+{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.gh-editorial-title-row h2
+{
+    flex: 1;
+}
+
+.gh-editorial-image-link 
+{
+    display: block;
+    flex: 0 0 180px;
+}
+
+.gh-editorial-image 
+{
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* MOBILE */
+@media (max-width: 768px) 
+{
+    .gh-editorial-title-row 
+    {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .gh-editorial-image-link
+    {
+        width: 150px;
+        flex: none;
+    }
+}
+
 /* ------------------ STYLE SEZIONE: ABOUT ------------------------ */
 
 /* SCRITTA: FRANZZINHO */
