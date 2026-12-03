@@ -2282,46 +2282,29 @@ body.goats-editorial-home
 }
 
 /* IMAGE - FUORI DALLE RIGHE */
-.gh-editorial-title-row 
+#visione-title 
 {
-    display: flex;
-    align-items: center;
-    gap: 35px;
+    position: relative;
+    overflow: visible;
 }
 
-.gh-editorial-title-row h2
+#visione-title .gh-title-photo-link 
 {
-    flex: 1;
-}
-
-.gh-editorial-image-link 
-{
+    position: absolute;
+    top: 0;
+    right: calc(100% + 28px);
     display: block;
-    flex: 0 0 180px;
+    width: clamp(150px, 25vw, 230px);
+    z-index: 2;
+    text-decoration: none;
 }
 
-.gh-editorial-image 
+#visione-title .gh-title-photo 
 {
     display: block;
     width: 100%;
     height: auto;
-    object-fit: contain;
-}
-
-/* MOBILE */
-@media (max-width: 768px) 
-{
-    .gh-editorial-title-row 
-    {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .gh-editorial-image-link
-    {
-        width: 150px;
-        flex: none;
-    }
+    object-fit: cover;
 }
 
 /* ------------------ STYLE SEZIONE: ABOUT ------------------------ */
