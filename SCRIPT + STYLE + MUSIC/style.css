@@ -2333,6 +2333,37 @@ body.goats-editorial-home
     }
 }
 
+/* CENTRATURA RIQUADRO FOTO: FACTS NOT LIES */
+.gh-root .gh-evidence-grid
+{
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+}
+
+/* LARGHEZZA RIQUADRO */
+.gh-root .gh-evidence-card
+{
+    width: 100%;
+    max-width: 980px;
+}
+
+/* SCRITTA + LINEA INFERIORE */
+.gh-root .gh-evidence figcaption
+{
+    display: block;
+    margin-top: 16px;
+    padding: 0 0 14px;
+    border-top: 0;
+    border-bottom: 2px solid var(--paper);
+    text-align: left;
+}
+
+/* SCRITTA */
+.gh-root .gh-evidence figcaption strong
+{
+    display: block;
+}
+
 /* ------------------ STYLE SEZIONE: ABOUT ------------------------ */
 
 /* SCRITTA: FRANZZINHO */
