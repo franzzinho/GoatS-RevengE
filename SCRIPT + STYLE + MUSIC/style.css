@@ -1141,6 +1141,7 @@ body.goats-editorial-home
 {
     font-size: clamp(3.6rem,7vw,8rem);
     margin: 18px 0 0
+    transform: translateY(10px);
 }
 
 .gh-root .gh-evidence-head p
