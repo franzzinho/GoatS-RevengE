@@ -2333,32 +2333,54 @@ body.goats-editorial-home
     }
 }
 
-/* CENTRATURA RIQUADRO FOTO: FACTS NOT LIES */
+/* CENTRATURA E SPOSTAMENTO VERSO L'ALTO */
 .gh-root .gh-evidence-grid
 {
     grid-template-columns: minmax(0, 1fr);
     justify-items: center;
+    margin-top: -24px;
 }
 
-/* LARGHEZZA RIQUADRO */
+/* LARGHEZZA DEL RIQUADRO */
 .gh-root .gh-evidence-card
 {
     width: 100%;
     max-width: 980px;
 }
 
-/* SCRITTA + LINEA INFERIORE */
+/* PROPORZIONI FOTO */
+.gh-root .gh-evidence-image
+{
+    display: block;
+    min-height: 0;
+    height: auto;
+    aspect-ratio: auto;
+}
+
+/* MOSTRA L'IMMAGINE SENZA TAGLIARLA */
+.gh-root .gh-evidence-image .gh-evidence-photo
+{
+    position: relative;
+    inset: auto;
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* LINEA SOPRA E LINEA SOTTO */
 .gh-root .gh-evidence figcaption
 {
     display: block;
     margin-top: 16px;
-    padding: 0 0 14px;
-    border-top: 0;
+    padding: 14px 0;
+    border-top: 2px solid var(--paper);
     border-bottom: 2px solid var(--paper);
     text-align: left;
 }
 
-/* SCRITTA */
+/* TESTO */
 .gh-root .gh-evidence figcaption strong
 {
     display: block;
