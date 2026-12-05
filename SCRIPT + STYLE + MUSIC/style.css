@@ -2388,6 +2388,13 @@ body.goats-editorial-home
     text-align: center;
 }
 
+/* SPOSTAMENTO SCRITTA: FACTS */
+.gh-root #reale-title
+{
+    position: relative !important;
+    top: -25px !important;
+}
+
 /* ------------------ STYLE SEZIONE: ABOUT ------------------------ */
 
 /* SCRITTA: FRANZZINHO */
